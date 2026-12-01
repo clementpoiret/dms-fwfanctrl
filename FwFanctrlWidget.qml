@@ -3,6 +3,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -211,7 +212,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "mode_fan"
                 size: root.iconSize
                 color: root.available ? Theme.widgetIconColor : Theme.error
@@ -232,7 +233,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXXS
 
-            DankIcon {
+            DIcon {
                 name: "mode_fan"
                 size: root.iconSize
                 color: root.available ? Theme.widgetIconColor : Theme.error
@@ -272,7 +273,7 @@ PluginComponent {
             }
 
             headerActions: Component {
-                DankActionButton {
+                DActionButton {
                     iconName: "refresh"
                     iconColor: Theme.surfaceVariantText
                     buttonSize: Theme.iconSize + Theme.spacingXS
@@ -334,7 +335,7 @@ PluginComponent {
                                         anchors.horizontalCenter: parent.horizontalCenter
                                         spacing: Theme.spacingXS
 
-                                        DankIcon {
+                                        DIcon {
                                             name: modelData.icon
                                             size: Theme.iconSizeSmall
                                             color: Theme.surfaceVariantText
@@ -378,7 +379,7 @@ PluginComponent {
                         wrapMode: Text.WordWrap
                     }
 
-                    DankListView {
+                    DListView {
                         id: strategyList
 
                         width: parent.width
@@ -418,7 +419,7 @@ PluginComponent {
                                 anchors.margins: Theme.spacingS
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     name: strategyRow.pending
                                         ? "hourglass_top"
                                         : strategyRow.selected ? "check_circle" : "radio_button_unchecked"
